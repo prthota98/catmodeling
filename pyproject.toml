@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "catmodeling"
 version = "0.0.1"
-description = "Manipulation of catastrophe model outputs, including simulating year loss tables (YLTs) from event loss tables (ELTs), adjusting the frequencies of events in YLTs to create new YLTs, applying catastrophe excess of loss contracts (catXL), applying hours clauses, and calculating diagnostics from ELTs and YLTs, such as average annual loss and exceedance probability curves. Frequency adjustment routines are based on Jewson, S. (2023), 'A new simulation algorithm for more precise estimates of change in catastrophe risk models, with application to hurricanes and climate change' (doi:10.1007/s00477-023-02409-0)."
+description = "Catastrophe risk modeling: simulate and adjust event/year loss tables, price catXL reinsurance layers, and apply hours clauses."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "AGPL-3.0-or-later"
