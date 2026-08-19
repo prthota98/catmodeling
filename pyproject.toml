@@ -33,8 +33,7 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
 ]
 authors = [
-    { name = "Stephen Jewson", email = "stephen.jewson@gmail.com" },
-    { name = "Prasad Thota", email = "prthota98@gmail.com" }
+    { name = "Stephen Jewson and Prasad Thota" }
 ]
 maintainers = [
     { name = "Prasad Thota", email = "prthota98@gmail.com" }
